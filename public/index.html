@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Home Sensor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <h1>Smart Home Sensor</h1>
+      <p class="tagline">Document store • Live sensor simulation • REST API</p>
+      <button type="button" class="btn btn-simulate" id="simulate">Simulate now</button>
+    </header>
+
+    <section class="cards" id="cards">
+      <!-- Filled by JS -->
+    </section>
+
+    <section class="charts">
+      <div class="panel">
+        <h2>Latest readings (by sensor)</h2>
+        <div class="chart-container">
+          <canvas id="chartLatest" width="400" height="200"></canvas>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Stats (avg last 60 min)</h2>
+        <div class="chart-container">
+          <canvas id="chartStats" width="400" height="200"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="alerts panel">
+      <h2>Alerts (from separate NeDB collection)</h2>
+      <ul id="alerts"></ul>
+    </section>
+
+    <footer class="footer">
+      Data stored as documents in NeDB. New readings every 3s + manual simulate.
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

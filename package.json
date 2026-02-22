@@ -1,0 +1,17 @@
+{
+  "name": "smart-home-sensor",
+  "version": "1.0.0",
+  "description": "Smart Home Sensor Dashboard — NoSQL document store with live simulation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nosql", "nedb", "sensors", "dashboard"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "nedb-promises": "^6.0.1"
+  }
+}
